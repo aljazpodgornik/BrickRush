@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Brick Rush</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="wrapper">
+    <h1>Brick Rush</h1>
+
+    <div class="info">
+      <p>Točke: <mark id="tocke">0</mark></p>
+      <p>Čas: <mark id="cas">00:00</mark></p>
+    </div>
+
+    <canvas id="canvas" width="500" height="400"></canvas>
+
+    <div class="controls">
+      <label class="difficultyControl" for="difficultySelect">
+        Težavnost
+        <select id="difficultySelect">
+          <option value="easy">Lahko</option>
+          <option value="normal" selected>Normalno</option>
+          <option value="hard">Težko</option>
+        </select>
+      </label>
+      <button id="startPauseBtn">Start</button>
+      <button id="restartBtn">Ponovni začetek</button>
+    </div>
+
+    <button id="infoBtn" class="iconButton" type="button" title="Informacije" aria-label="Informacije o igri">
+      i
+    </button>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <script src="script.js"></script>
+</body>
+</html>
